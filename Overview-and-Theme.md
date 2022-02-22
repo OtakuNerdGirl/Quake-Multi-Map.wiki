@@ -1,1 +1,1 @@
-For the theme of my multiplayer map I wanted to do something different and have it ice-themed, but more so in an outdoor setting. 
+For the theme of my multiplayer map I wanted to do something different and have it ice-themed, but more so in an outdoor snowy setting. Digging into Quake more and scrolling through Skyboxes and how to use them and it is an element I want to incorporate into my level. There will be challenges when it comes to textures making sure they still fit the theme without it being just blanket white everywhere. 
