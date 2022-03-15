@@ -8,7 +8,8 @@ The darkened sky with the moon shining through brought about the isolation that 
 # Guidance and Orientation
 
 There are a few spots on the map that can be climbed up like stairs and one way I wanted to use the textures with them is to show that they are climbable 
-![Screenshot (53)](https://user-images.githubusercontent.com/49170905/158466772-57814ffb-73ac-42a6-8af5-26d96733f3fb.png)
+![Screenshot (53)](https://user-images.githubusercontent.com/49170905/158468878-78ef23f2-4890-49b3-980c-865e5646c136.png)
+
 
 While here it's very clear that you have to go over them because of how both the hallway I later use the texture and similar stairs hoping that others will be able to pick up that they are in fact climbable. Making them a different texture also falls into one of Romero's rules about changing floor texture when there are floors at different elevations. 
  
